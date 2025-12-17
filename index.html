@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <title>Expense Tracker</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="w-full flex flex-col bg-gradient-to-br items-center from-indigo-500 to-purple-600" style="background-image: url(./images/what-is-money-market-d.jpg); background-size: cover; background-repeat: no-repeat; background-position: right; ">
+
+    <nav class="w-full bg-stone-100 h-[10vh] flex justify-between items-center shadow-2xl z-2 ">
+
+        <h1 class="text-2xl font-bold text-black px-[3vw] py-[1vh] text-shadow-lg">INR<i class="fa-solid fa-dollar-sign" style="color: #FFD43B;"></i>Calculator</h1>
+        <div>
+            <button class="hidden sm:inline-block md:inline-block bg-black hover:bg-gray-800 cursor-pointer px-[1vw] py-[1.5vh] font-bold text-white my-[1vh] rounded-full " >Sign in</button>
+            <i class="fa-solid fa-user ml-[1vw] mr-[2vw] text-black font-bold"></i>
+            <i class="md:hidden sm:hidden fa-solid fa-bars-staggered mr-[2vw] ml-[1vw] text-black font-bold"></i>
+        </div>
+    </nav> 
+
+    <div class="w-full flex items-center justify-start h-[100vh] py-[10vh] sm:px-[15vw] md:px-[10vw] px-[5vw] my-[15vh] sm:my-[15vh] md:[my-13vh] z-1">
+        <div class="bg-transparent backdrop-blur-md sm:w-[30vw] md:[40vw] w-[90vw]  py-[4vh] px-[3vw] rounded-2xl shadow-2xl">
+
+            <h1 class="text-2xl font-bold text-center mb-[2vh]">💰 Expense Tracker</h1>
+
+            <!-- Balance -->
+            <div class="text-center mb-[2vh]">
+                <p class="text-gray-500">Your Balance</p>
+                <h2 id="balance" class="text-3xl font-semibold">₹0</h2>
+            </div>
+
+            <!-- Income / Expense -->
+            <div class="flex justify-between gap-3 mb-[2vh]">
+                <div class="w-1/2 bg-green-100 text-green-600 p-3 rounded-xl text-center">
+                    <p class="text-sm">Income</p>
+                    <p id="income" class="text-xl font-bold">₹0</p>
+                </div>
+
+                <div class="w-1/2 bg-red-100 text-red-600 p-3 rounded-xl text-center">
+                    <p class="text-sm">Expense</p>
+                    <p id="expense" class="text-xl font-bold">₹0</p>
+                </div>
+            </div>
+
+            <!-- History -->
+            <h3 class="font-semibold mb-2">History</h3>
+            <ul id="list" class="space-y-2 mb-4"></ul>
+
+            <!-- Add Transaction -->
+            <h3 class="font-semibold mb-2">Add Transaction</h3>
+            <form id="form" class="space-y-2">
+                <input id="text" type="text" placeholder="Description"
+                    class="w-full p-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-400"
+                    required />
+
+                <input id="amount" type="number" placeholder="+income / -expense"
+                    class="w-full p-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-400"
+                    required />
+
+                <button class="w-full bg-indigo-500 text-white py-2 rounded-lg hover:bg-indigo-600 transition">
+                    Add Transaction
+                </button>
+            </form>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
